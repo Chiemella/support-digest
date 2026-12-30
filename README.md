@@ -4,6 +4,8 @@ An n8n workflow that collects customer questions and sends one Telegram summary 
 
 ![The workflow in n8n](images/workflow.png)
 
+**[Watch the 50-second demo](support-digest-demo.mp4)** (captions, no sound, test data)
+
 ## Example
 Sent to Telegram from made-up test questions, with the topics chosen by the AI:
 
